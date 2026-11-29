@@ -1,26 +1,25 @@
 # Nixflow — self-hosted
 
 Run Nixflow on your own server, free — including for your business. The free
-**Community** edition is the same app as Nixflow Cloud for a small team; a
-**Business** license lifts the limits and unlocks the rest (see
-[Community and Business](#community-and-business)).
+**Community** edition is the same app as Nixflow Cloud for a small team; the
+**Pro** and **Team** plans raise the limits and unlock the rest (see
+[Plans](#plans)).
 
-## Community and Business
+## Plans
 
-| | Community (free) | Business (license key) |
-|---|---|---|
-| Tracks switched on at once | 10 | Unlimited |
-| Runs per month | 5,000 | Unlimited |
-| Users | 5 | Unlimited |
-| Workspaces (companies) | 1 | Unlimited |
-| Run history | last 7 days | Unlimited |
-| Environments | Dev | Dev, Test, Prod + Deployments |
-| Roles | Admin, Editor | + Viewer, per-feature permissions |
-| Version history, Reports, Activity logs | — | ✓ |
-| Enterprise apps (SAP, NetSuite, Coupa, Workday, ServiceNow, Jira, Salesforce) | — | ✓ |
-| AI Consultant, Knowledge bases, custom Job History columns | — | ✓ |
-| External User Portal, no "Powered by Nixflow" | — | ✓ |
-| Support | Community forum | Email support |
+| | Community (free) | Pro | Team |
+|---|---|---|---|
+| Tracks on · runs a month · users · history | 10 · 5,000 · 5 · 7 days | the plan's limits | the plan's limits |
+| Environments | Dev | Dev, Test, Prod + Deployments | Dev, Test, Prod + Deployments |
+| Version history, Reports, Activity logs | — | ✓ | ✓ |
+| Enterprise apps (SAP, NetSuite, Coupa, Workday, ServiceNow, Jira, Salesforce) | — | ✓ | ✓ |
+| AI Consultant, Knowledge bases, custom Job History columns | — | ✓ | ✓ |
+| Roles | Admin, Editor | Admin, Editor | + Viewer, per-feature permissions |
+| External User Portal, own branding (no "Powered by Nixflow") | — | — | ✓ |
+| Support | Community forum | Email | Priority |
+
+Each plan's limits and price are on https://nixflow.cloud/self-hosted/pricing.
+**Enterprise** (unlimited, several workspaces, SLA) is by arrangement.
 
 Everything else — every other app and step, AI Agent and Assistant with your
 own key, webhooks, schedules, the database and file manager — is in Community.
@@ -30,14 +29,11 @@ own key, webhooks, schedules, the database and file manager — is in Community.
   internet? It registers locally and sends the name later.
 - **Upgrading never breaks a server.** Tracks that were already switched on
   before the limits existed keep running; only new ones count.
-- **Business license or add-ons:** buy at
-  https://nixflow.cloud/self-hosted/pricing (or from the **Get Business**
-  button in your admin portal → License — then the key installs itself on your
-  server within a day). The key is also emailed; an admin can paste it in the
-  admin portal → **License**. Keys are checked on your server itself, so they
-  work offline. Add-ons (more users, more tracks and runs, enterprise apps,
-  environments, AI pack, insights, team, portal, priority support) can be bought
-  on their own.
+- **Pro or Team license:** buy at https://nixflow.cloud/self-hosted/pricing
+  (or from **See plans** in your admin portal → License — then the key installs
+  itself on your server within hours). The key is also emailed; an admin can
+  paste it in the admin portal → **License**. Keys are checked on your server
+  itself, so they work offline.
 - **Renewal:** when a license ends, everything keeps working for 14 more days.
 
 Changing or bypassing the license check isn't allowed by Nixflow's license
