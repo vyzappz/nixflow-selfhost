@@ -29,11 +29,13 @@ own key, webhooks, schedules, the database and file manager — is in Community.
   internet? It registers locally and sends the name later.
 - **Upgrading never breaks a server.** Tracks that were already switched on
   before the limits existed keep running; only new ones count.
-- **Pro or Team license:** buy at https://nixflow.cloud/self-hosted/pricing
-  (or from **See plans** in your admin portal → License — then the key installs
-  itself on your server within hours). The key is also emailed; an admin can
-  paste it in the admin portal → **License**. Keys are checked on your server
-  itself, so they work offline.
+- **Pro or Team license** (Nixflow 1.9.0 or newer): buy monthly or yearly at
+  https://nixflow.cloud/self-hosted/pricing — or from **See plans** in your
+  admin portal → License; then the key installs itself on your server within a
+  few hours, or right away with License → **Check for updates**. The key is also
+  emailed; an admin can paste it in the admin portal → **License**. Keys are
+  checked on your server itself, so they work offline. Plans renew
+  automatically; each renewal's key arrives the same way.
 - **Renewal:** when a license ends, everything keeps working for 14 more days.
 
 Changing or bypassing the license check isn't allowed by Nixflow's license
