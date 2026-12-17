@@ -165,6 +165,7 @@ services:
       # Optional
       RESEND_API_KEY: ${RESEND_API_KEY:-}
       EMAIL_FROM: ${EMAIL_FROM:-}
+      EMAIL_REPLY_TO: ${EMAIL_REPLY_TO:-}
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
       # Daily "new version available?" check (random install ID + version
       # only). Set UPDATE_CHECK=false in .env to turn it off.

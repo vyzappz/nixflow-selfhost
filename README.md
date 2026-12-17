@@ -7,19 +7,22 @@ Run Nixflow on your own server, free — including for your business. The free
 
 ## Plans
 
-| | Community (free) | Pro | Team |
-|---|---|---|---|
-| Tracks on · runs a month · users · history | 10 · 5,000 · 5 · 7 days | the plan's limits | the plan's limits |
-| Environments | Dev | Dev, Test, Prod + Deployments | Dev, Test, Prod + Deployments |
-| Version history, Reports, Activity logs | — | ✓ | ✓ |
-| Enterprise apps (SAP, NetSuite, Coupa, Workday, ServiceNow, Jira, Salesforce) | — | ✓ | ✓ |
-| AI Consultant, Knowledge bases, custom Job History columns | — | ✓ | ✓ |
-| Roles | Admin, Editor | Admin, Editor | + Viewer, per-feature permissions |
-| External User Portal, own branding (no "Powered by Nixflow") | — | — | ✓ |
-| Support | Community forum | Email | Priority |
+| | Community (free) | Pro | Team | Enterprise |
+|---|---|---|---|---|
+| Tracks on · runs a month · users · history | 10 · 5,000 · 5 · 10 days | the plan's limits | the plan's limits | unlimited · 90 days |
+| Workspaces (companies) | 1 | 1 | 1 | unlimited |
+| Environments | Dev | Dev, Test, Prod + Deployments | Dev, Test, Prod + Deployments | Dev, Test, Prod + Deployments |
+| Version history, Reports, Activity logs | — | ✓ | ✓ | ✓ |
+| Enterprise apps (SAP, NetSuite, Coupa, Workday, ServiceNow, Jira, Salesforce) | — | ✓ | ✓ | ✓ |
+| AI Consultant, Knowledge bases, custom Job History columns | — | ✓ | ✓ | ✓ |
+| Roles | Admin, Editor | Admin, Editor | + Viewer, per-feature permissions | + Viewer, per-feature permissions |
+| External User Portal, own branding (no "Powered by Nixflow") | — | — | ✓ | ✓ |
+| Support | Community forum | Email | Priority | Priority + SLA |
 
 Each plan's limits and price are on https://nixflow.cloud/self-hosted/pricing.
-**Enterprise** (unlimited, several workspaces, SLA) is by arrangement.
+**Enterprise** (unlimited, several workspaces, SLA) is bought online like Pro and Team.
+Prices include tax. India pays through Razorpay (UPI, cards, net banking) with a
+GST invoice; everywhere else through Dodo Payments.
 
 Everything else — every other app and step, AI Agent and Assistant with your
 own key, webhooks, schedules, the database and file manager — is in Community.
@@ -29,13 +32,14 @@ own key, webhooks, schedules, the database and file manager — is in Community.
   internet? It registers locally and sends the name later.
 - **Upgrading never breaks a server.** Tracks that were already switched on
   before the limits existed keep running; only new ones count.
-- **Pro or Team license** (Nixflow 1.9.0 or newer): buy monthly or yearly at
+- **Pro, Team or Enterprise license** (Nixflow 1.9.0 or newer): buy monthly or yearly at
   https://nixflow.cloud/self-hosted/pricing — or from **See plans** in your
   admin portal → License; then the key installs itself on your server within a
   few hours, or right away with License → **Check for updates**. The key is also
   emailed; an admin can paste it in the admin portal → **License**. Keys are
-  checked on your server itself, so they work offline. Plans renew
-  automatically; each renewal's key arrives the same way.
+  checked on your server itself, so they work offline. Each payment covers one
+  month or one year — no auto-renewal; buy again to renew, and the new key
+  arrives the same way (renewing early adds the time on).
 - **Renewal:** when a license ends, everything keeps working for 14 more days.
 
 Changing or bypassing the license check isn't allowed by Nixflow's license
